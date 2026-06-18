@@ -80,7 +80,7 @@ Centralizar a operação de dropshipping em uma única plataforma integrada, ofe
 - Busca vetorial e recuperação semântica
 - Arquiteturas evolutivas
 
-#### Roadmap do projeto: 
+#### Roadmap do projeto: https://github.com/Sanders001/Operational_plataform_docs/blob/main/road_maps/latest
 
 ## Atualmente estudando
 
